@@ -52,11 +52,13 @@ A passionate **Full-Stack Developer** with **5-8 years** of experience crafting 
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-4285F4?style=for-the-badge&logo=github-actions&logoColor=white)
 
-## 📊 GitHub Stats
+## 🔥 GitHub Streak
 
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=princeisaacisrael100-lab&show_icons=true&theme=radical)
+<div align="center">
+  
+[![GitHub Streak](https://streak-stats.demolab.com?user=princeisaacisrael100-lab&theme=radical)](https://git.io/streak-stats)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=princeisaacisrael100-lab&layout=compact&theme=radical)
+</div>
 
 ## 🔥 Featured Projects
 
@@ -64,11 +66,10 @@ A passionate **Full-Stack Developer** with **5-8 years** of experience crafting 
 
 ## 💬 Let's Connect
 
-- 📧 **Email:** [princeisaacisrael100@gmail.com]
-- 🐦 **Twitter:** [@Hunter_fgs]
-- 💼 **LinkedIn:** [prince-isaac-israel-aa755237a]
-- 🌐 **Portfolio:** [https://my-portfolio-brown-eight-56.vercel.app/]
-  
+- 📧 **Email:** princeisaacisrael100@gmail.com
+- 🐦 **Twitter:** [@Hunter_fgs](https://twitter.com/Hunter_fgs)
+- 💼 **LinkedIn:** [prince-isaac-israel](https://linkedin.com/in/prince-isaac-israel-aa755237a)
+- 🌐 **Portfolio:** [https://my-portfolio-brown-eight-56.vercel.app/](https://my-portfolio-brown-eight-56.vercel.app/)
 
 ## 🤝 Open to Collaboration
 
